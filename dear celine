@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Kamu</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #fce3ec, #e0f7fa);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 500px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      line-height: 1.6;
+    }
+    h2 {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Untuk Kamu 🤍</h2>
+    <p>
+      Mungkin hari-hari kamu sekarang lagi dipenuhi banyak hal yang bahkan kamu sendiri susah jelasin apa yang kamu rasain. I know it’s not easy.
+    </p>
+    <p>
+      Aku mungkin nggak bisa langsung menyelesaikan semua masalah kamu, but I’ll always be here for you. Mau kamu butuh atau nggak, aku tetap di sini nemenin kamu.
+    </p>
+    <p>
+      I won’t ever let you go through all of this alone. Hidup memang nggak selalu berjalan baik, and maybe this is just one of the ways Tuhan lagi nguji kamu.
+    </p>
+    <p>
+      God is always by your side, and He will never give you more than you can handle.
+    </p>
+    <p>
+      So please, don’t be too hard on yourself. You’re not alone 🤍
+    </p>
+  </div>
+</body>
+</html>
